@@ -1679,6 +1679,8 @@
 
 ## others 
 
+- [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) - Demonstration and Template Projects
+- [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - A CLI for interacting with Google Colab runtimes
 - [kkhkl/Jinghang-Dictionary](https://github.com/kkhkl/Jinghang-Dictionary) - 景行词库——Gboard输入法（中文简体）词库，更轻、更快捷。
 - [wangzt-halo/MV2DFusion](https://github.com/wangzt-halo/MV2DFusion) - MV2DFusion
 - [ototoi/pbrt-r4](https://github.com/ototoi/pbrt-r4) - pbrt-r4 is a Rust implementation of pbrt-v4
