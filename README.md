@@ -375,6 +375,7 @@
 
 ## Java 
 
+- [TartaricAcid/NetMusic](https://github.com/TartaricAcid/NetMusic) - 
 - [Antikythera-Studios/epicfight](https://github.com/Antikythera-Studios/epicfight) - Epic Fight - A soulslike minecraft mod, adding lots of game mechanics, features, and game changing things for you to discover in your adventures !
 - [ming-sc/NetMusic-BetterLogin](https://github.com/ming-sc/NetMusic-BetterLogin) - 
 - [zhongbai2333/NetMusicCanPlayBili](https://github.com/zhongbai2333/NetMusicCanPlayBili) - Adds Bilibili video audio playback support to NetMusic.
