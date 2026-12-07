@@ -1680,6 +1680,7 @@
 
 ## others 
 
+- [TartaricAcid/NetMusic](https://github.com/TartaricAcid/NetMusic) - 
 - [audacity/audacity](https://github.com/audacity/audacity) - Audio Editor
 - [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) - Demonstration and Template Projects
 - [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) - A CLI for interacting with Google Colab runtimes
