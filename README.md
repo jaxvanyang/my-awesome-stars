@@ -858,6 +858,7 @@
 
 ## Rust 
 
+- [HMCL-dev/HMCLauncher-rs](https://github.com/HMCL-dev/HMCLauncher-rs) - 
 - [ototoi/pbrt-r4](https://github.com/ototoi/pbrt-r4) - pbrt-r4 is a Rust implementation of pbrt-v4
 - [SirCesarium/modcrawl](https://github.com/SirCesarium/modcrawl) - Detect, inspect, and analyze Minecraft mods and plugins from JARs.
 - [ruffle-rs/ruffle](https://github.com/ruffle-rs/ruffle) - A Flash Player emulator written in Rust
@@ -1088,6 +1089,7 @@
 
 ## TypeScript 
 
+- [FabricMC/mcsrc](https://github.com/FabricMC/mcsrc) - An online Minecraft source code viewer
 - [harttle/md-padding](https://github.com/harttle/md-padding) - AST-based padding for Markdown and natural language, improving readability in multilingual documents. Supports Vim and VSCode.
 - [Drew-Chase/sievemc](https://github.com/Drew-Chase/sievemc) - A cli and desktop tool for detecting and filtering minecraft mod jars by side - client-only, server-only, or both.  Supports Fabric, NeoForge, and Forge mod formats
 - [stats-organization/github-stats-extended](https://github.com/stats-organization/github-stats-extended) - Dynamically generate GitHub stats for your READMEs.
