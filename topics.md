@@ -1680,6 +1680,8 @@
 
 ## others 
 
+- [FabricMC/mcsrc](https://github.com/FabricMC/mcsrc) - An online Minecraft source code viewer
+- [HMCL-dev/HMCLauncher-rs](https://github.com/HMCL-dev/HMCLauncher-rs) - 
 - [TartaricAcid/NetMusic](https://github.com/TartaricAcid/NetMusic) - 
 - [audacity/audacity](https://github.com/audacity/audacity) - Audio Editor
 - [godotengine/godot-demo-projects](https://github.com/godotengine/godot-demo-projects) - Demonstration and Template Projects
