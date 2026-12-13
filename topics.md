@@ -1683,6 +1683,8 @@
 
 ## others 
 
+- [JoeyDeVries/LearnOpenGL](https://github.com/JoeyDeVries/LearnOpenGL) - Code repository of all OpenGL chapters from the book and its accompanying website https://learnopengl.com
+- [gabrielvicenteYT/modrinth-icons](https://github.com/gabrielvicenteYT/modrinth-icons) - Branding and icons designed and used by Modrinth
 - [IrisShaders/docs](https://github.com/IrisShaders/docs) - 
 - [FabricMC/mcsrc](https://github.com/FabricMC/mcsrc) - An online Minecraft source code viewer
 - [HMCL-dev/HMCLauncher-rs](https://github.com/HMCL-dev/HMCLauncher-rs) - 
