@@ -174,6 +174,7 @@
 
 ## C++ 
 
+- [JoeyDeVries/LearnOpenGL](https://github.com/JoeyDeVries/LearnOpenGL) - Code repository of all OpenGL chapters from the book and its accompanying website https://learnopengl.com
 - [audacity/audacity](https://github.com/audacity/audacity) - Audio Editor
 - [aseprite/aseprite](https://github.com/aseprite/aseprite) - Animated sprite editor & pixel art tool (Windows, macOS, Linux)
 - [BoomingTech/Piccolo](https://github.com/BoomingTech/Piccolo) - Piccolo (formerly Pilot) – mini game engine for games104
@@ -1095,6 +1096,7 @@
 
 ## TypeScript 
 
+- [gabrielvicenteYT/modrinth-icons](https://github.com/gabrielvicenteYT/modrinth-icons) - Branding and icons designed and used by Modrinth
 - [FabricMC/mcsrc](https://github.com/FabricMC/mcsrc) - An online Minecraft source code viewer
 - [harttle/md-padding](https://github.com/harttle/md-padding) - AST-based padding for Markdown and natural language, improving readability in multilingual documents. Supports Vim and VSCode.
 - [Drew-Chase/sievemc](https://github.com/Drew-Chase/sievemc) - A cli and desktop tool for detecting and filtering minecraft mod jars by side - client-only, server-only, or both.  Supports Fabric, NeoForge, and Forge mod formats
