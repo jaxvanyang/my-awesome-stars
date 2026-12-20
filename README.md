@@ -46,13 +46,13 @@
 - [Perl](#perl)
 - [PowerShell](#powershell)
 - [Python](#python)
-- [R](#r)
 - [Roff](#roff)
 - [Ruby](#ruby)
 - [Rust](#rust)
 - [SCSS](#scss)
 - [Shell](#shell)
 - [Spline Font Database](#spline-font-database)
+- [Svelte](#svelte)
 - [Swift](#swift)
 - [Tcl](#tcl)
 - [TeX](#tex)
@@ -842,10 +842,6 @@
 - [ctf-wiki/ctf-wiki](https://github.com/ctf-wiki/ctf-wiki) - Come and join us, we need you!
 - [linfangzhi/CSUST_network_auto_login](https://github.com/linfangzhi/CSUST_network_auto_login) - 长沙理工校园网登陆，用于长沙理工大学校园网登陆
 
-## R 
-
-- [jhelvy/splitKbCompare](https://github.com/jhelvy/splitKbCompare) - An interactive tool for comparing layouts of different split mechanical keyboards
-
 ## Roff 
 
 - [lydrainbowcat/tedukuri](https://github.com/lydrainbowcat/tedukuri) - 《算法竞赛进阶指南》资源社区
@@ -1071,6 +1067,10 @@
 ## Spline Font Database 
 
 - [alerque/libertinus](https://github.com/alerque/libertinus) - The Libertinus font family
+
+## Svelte 
+
+- [jhelvy/splitKbCompare](https://github.com/jhelvy/splitKbCompare) - An interactive tool for comparing layouts of different split mechanical keyboards
 
 ## Swift 
 
