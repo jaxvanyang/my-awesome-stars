@@ -1702,6 +1702,7 @@
 
 ## others 
 
+- [Redpred/tarkov-loot-map](https://github.com/Redpred/tarkov-loot-map) - 塔科夫3D物资地图。
 - [LearnOpenGL-CN/LearnOpenGL-CN](https://github.com/LearnOpenGL-CN/LearnOpenGL-CN) - http://learnopengl.com 系列教程的简体中文翻译
 - [JoeyDeVries/LearnOpenGL](https://github.com/JoeyDeVries/LearnOpenGL) - Code repository of all OpenGL chapters from the book and its accompanying website https://learnopengl.com
 - [gabrielvicenteYT/modrinth-icons](https://github.com/gabrielvicenteYT/modrinth-icons) - Branding and icons designed and used by Modrinth
