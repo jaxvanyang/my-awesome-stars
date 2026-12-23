@@ -452,6 +452,7 @@
 
 ## JavaScript 
 
+- [Redpred/tarkov-loot-map](https://github.com/Redpred/tarkov-loot-map) - 塔科夫3D物资地图。
 - [teaconmc/Xiaozhong](https://github.com/teaconmc/Xiaozhong) - 正山小种是一篇以尽可能简洁的篇幅带领 Minecraft 玩家入门的 Forge 模组开发指南。这篇指南立项于 2022 年 2 月 7 日，由 TeaCon 执行委员会负责维护，主要目的是使读者阅读后能够尽快开始模组开发，并加入到 TeaCon 的参赛选手大家庭中来。
 - [bryanbraun/anchorjs](https://github.com/bryanbraun/anchorjs) - Add deep anchor links to your docs.
 - [andredalbosco/wypst](https://github.com/andredalbosco/wypst) - Typst math typesetting for the web.
