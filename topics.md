@@ -1717,7 +1717,6 @@
 - [ototoi/pbrt-r4](https://github.com/ototoi/pbrt-r4) - pbrt-r4 is a Rust implementation of pbrt-v4
 - [misode/mcmeta](https://github.com/misode/mcmeta) - Processed, version controlled history of Minecraft's generated data and assets
 - [alfizari/Sekiro-Save-Editor](https://github.com/alfizari/Sekiro-Save-Editor) - Sekiro: Shadows Die Twice save editor for PC and PS4
-- [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) - DroidDeck brings the SteamOS experience to Android
 - [ming-sc/NetMusic-BetterLogin](https://github.com/ming-sc/NetMusic-BetterLogin) - 
 - [zhongbai2333/NetMusicCanPlayBili](https://github.com/zhongbai2333/NetMusicCanPlayBili) - Adds Bilibili video audio playback support to NetMusic.
 - [teaconmc/Xiaozhong](https://github.com/teaconmc/Xiaozhong) - 正山小种是一篇以尽可能简洁的篇幅带领 Minecraft 玩家入门的 Forge 模组开发指南。这篇指南立项于 2022 年 2 月 7 日，由 TeaCon 执行委员会负责维护，主要目的是使读者阅读后能够尽快开始模组开发，并加入到 TeaCon 的参赛选手大家庭中来。
